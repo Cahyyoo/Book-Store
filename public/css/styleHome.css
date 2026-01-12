@@ -1,0 +1,24 @@
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px;
+}
+
+button {
+    padding: 10px 30px;
+    background-color: #3fa5f9;
+    color: rgb(78, 78, 78);
+    border: none;
+    border-radius: 8px;
+    box-shadow: 2px 2px 5px rgba(78, 78, 78, .8);
+    color: rgba(255, 255, 255, 0.87);
+}
+
+button:hover {
+    background-color: #3e9ce9;
+    transition: all .5s ease-in-out;
+    cursor: pointer;
+}
+
+table {}
